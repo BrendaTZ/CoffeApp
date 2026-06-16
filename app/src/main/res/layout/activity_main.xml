@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/cream"
+    android:padding="25dp">
+
+    <ImageView
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/cafe"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LatteLove☕"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/coffe_dark"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="El mejor café de la ciudad"
+        android:textSize="16sp"
+        android:textColor="@color/coffee_light"/>
+
+    <Button
+        android:id="@+id/btnMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver Menú "
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@color/coffe_dark"/>
+
+    <Button
+        android:id="@+id/btnPedidos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hacer Pedido"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/gold"
+       />
+
+    <Button
+        android:id="@+id/btnVerPedidos"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Ver Pedidos"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="@color/coffee_light"/>
+    <TextView
+        android:id="@+id/txtConexion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Verificando conexión..."
+        android:textStyle="italic"
+        android:textSize="18sp"
+        android:textColor="@color/coffe_dark"
+        android:layout_marginTop="18dp"/>
+
+</LinearLayout>
